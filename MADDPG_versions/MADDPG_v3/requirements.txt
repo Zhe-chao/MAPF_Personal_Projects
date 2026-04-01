@@ -1,0 +1,20 @@
+# MADDPG_v3 项目依赖
+tensorflow>=2.10.0
+torch>=1.13.0
+gymnasium>=0.28.0
+pettingzoo>=1.22.0  # 多智能体环境
+numpy>=1.22.0
+matplotlib>=3.6.0
+scipy>=1.9.0
+pillow>=9.3.0
+tensorboard>=2.10.0  # 可视化工具
+dgl>=1.0.0  # 图神经网络库
+sortedcontainers>=2.4.0  # 优先经验回放
+tqdm>=4.64.0  # 进度条
+pandas>=1.5.0  # 数据分析
+networkx>=3.0.0
+seaborn>=0.12.0
+wandb>=0.15.0  # 实验跟踪
+pytest>=7.3.0  # 测试框架
+setuptools>=68.0.0
+wheel>=0.40.0 

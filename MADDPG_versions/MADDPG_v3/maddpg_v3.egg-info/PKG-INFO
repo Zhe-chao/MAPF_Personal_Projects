@@ -1,0 +1,21 @@
+Metadata-Version: 2.2
+Name: maddpg_v3
+Version: 0.1.0
+Summary: Multi-Agent DDPG with GNN and PER Enhancements
+Author: Claude AI
+Requires-Dist: tensorflow>=2.10.0
+Requires-Dist: torch>=1.13.0
+Requires-Dist: gymnasium>=0.28.0
+Requires-Dist: pettingzoo>=1.22.0
+Requires-Dist: numpy>=1.22.0
+Requires-Dist: matplotlib>=3.6.0
+Requires-Dist: scipy>=1.9.0
+Requires-Dist: pillow>=9.3.0
+Requires-Dist: tensorboard>=2.10.0
+Requires-Dist: dgl>=1.0.0
+Requires-Dist: sortedcontainers>=2.4.0
+Requires-Dist: tqdm>=4.64.0
+Requires-Dist: pandas>=1.5.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
